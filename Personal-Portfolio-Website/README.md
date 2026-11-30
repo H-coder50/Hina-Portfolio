@@ -108,7 +108,7 @@ Here are some of my featured Data Science and AI projects.
 | Data Analysis Agent | AI-powered application for interacting with datasets. | Python, Ollama, Streamlit |
 | CNIC KYC OCR System | Extracts information from identity documents using OCR. | Python, EasyOCR, OpenCV |
 | AI Text Summarizer | Generates concise summaries using language models. | Python, Ollama, FastAPI |
-| LearnSphere AI Tutor | AI-powered learning and quiz assistant. | Python, LLMs, FastAPI |
+| AI Tutor | AI-powered learning and quiz assistant. | Python, LLMs, FastAPI |
 | Energy Consumption Forecasting | Forecasts energy consumption using time-series models. | Python, ARIMA, XGBoost |
 
 ### Explore My Projects
@@ -181,7 +181,7 @@ I am open to freelance opportunities, collaborations, and projects related to Da
 
 - **GitHub:** [H-coder50](https://github.com/H-coder50)
 - **Email:** hinaashar2020@gmail.com
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** https://www.linkedin.com/in/hina-ashar-ai/
 
 ---
 
