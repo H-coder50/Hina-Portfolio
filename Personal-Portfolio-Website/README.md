@@ -2,7 +2,7 @@
 
 ### Data Scientist | Machine Learning Engineer | AI Engineer
 
-Welcome to my personal portfolio repository! This website showcases my technical skills, professional interests, and projects in **Data Science, Machine Learning, Artificial Intelligence, and Web Development**.
+Welcome to my personal portfolio repository! This website showcases my technical skills, professional interests, and projects in **Data Science, Machine Learning, Deep Learning & Artificial Intelligence**.
 
 My goal is to transform data into meaningful insights and build intelligent, practical AI-powered solutions.
 
@@ -94,7 +94,6 @@ I also use HTML, CSS, and JavaScript to create responsive and user-friendly inte
 **Web Development**
 - HTML5
 - CSS3
-- JavaScript
 
 ---
 
